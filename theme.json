@@ -21,7 +21,7 @@
 				{ "slug": "lane-red", "name": "Leinenrot", "color": "#D7263D" },
 				{ "slug": "water", "name": "Beckenwasser", "color": "#EEF5FA" },
 				{ "slug": "white", "name": "Weiß", "color": "#FFFFFF" },
-				{ "slug": "text", "name": "Text", "color": "#2F3D55" }
+				{ "slug": "fliesstext", "name": "Text", "color": "#2F3D55" }
 			]
 		},
 		"typography": {
@@ -95,7 +95,7 @@
 	"styles": {
 		"color": {
 			"background": "var(--wp--preset--color--white)",
-			"text": "var(--wp--preset--color--text)"
+			"text": "var(--wp--preset--color--fliesstext)"
 		},
 		"typography": {
 			"fontFamily": "var(--wp--preset--font-family--lexend)",

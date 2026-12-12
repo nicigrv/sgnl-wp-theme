@@ -11,7 +11,7 @@
 	--sky: var(--wp--preset--color--sky, #8FC9EC);
 	--lane-red: var(--wp--preset--color--lane-red, #D7263D);
 	--water: var(--wp--preset--color--water, #EEF5FA);
-	--text: var(--wp--preset--color--text, #2F3D55);
+	--text: var(--wp--preset--color--fliesstext, #2F3D55); /* Slug nicht „text“: die Klasse .has-text-color hat WordPress schon für jede eigene Textfarbe */
 	--muted: #5B6B83;
 	--line: #DCE6F0;
 	--font: var(--wp--preset--font-family--lexend, "Lexend", system-ui, sans-serif);
