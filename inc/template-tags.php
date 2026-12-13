@@ -84,14 +84,15 @@ function sgnl_header_media( $front ) {
 	}
 	echo '<div class="hero-media" data-slideshow="' . ( count( $ids ) > 1 ? '1' : '0' ) . '" aria-hidden="true">';
 	foreach ( $ids as $i => $id ) {
-		echo wp_get_attachment_image( $id, 'full', false, array(
+		// Erstes Bild sofort (wichtigstes Bild der Seite), die weiteren lädt theme.js kurz vor dem Wechsel
+		echo sgnl_hero_image( $id, array( // phpcs:ignore WordPress.Security.EscapeOutput
 			'class'         => 'hero-media__img' . ( 0 === $i ? ' is-active' : '' ),
 			'alt'           => '',
-			'loading'       => 0 === $i ? 'eager' : 'lazy',
+			'loading'       => 'eager',
 			'fetchpriority' => 0 === $i ? 'high' : 'low',
 			'sizes'         => '100vw',
 			'decoding'      => 'async',
-		) );
+		), $i > 0 );
 	}
 	echo '</div>';
 }

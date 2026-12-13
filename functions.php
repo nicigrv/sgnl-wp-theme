@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SGNL_THEME_VERSION', '2.1.1' );
+define( 'SGNL_THEME_VERSION', '2.2.0' );
 define( 'SGNL_THEME_DIR', get_stylesheet_directory() );
 define( 'SGNL_THEME_URI', get_stylesheet_directory_uri() );
 
@@ -44,6 +44,7 @@ new SGNL_Theme_GitHub_Updater( array(
 ) );
 require SGNL_THEME_DIR . '/inc/customizer.php';
 require SGNL_THEME_DIR . '/inc/template-tags.php';
+require SGNL_THEME_DIR . '/inc/images.php';
 
 /* -------------------------------------------------------------------------
  * Grundeinrichtung
